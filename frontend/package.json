@@ -9,9 +9,10 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "next": "^15.5.16",
+    "next": "^15.5.29",
     "react": "^18.3",
-    "react-dom": "^18.3"
+    "react-dom": "^18.3",
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
     "@types/node": "^22",
